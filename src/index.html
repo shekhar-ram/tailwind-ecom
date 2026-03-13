@@ -1,0 +1,166 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="./output.css" rel="stylesheet">
+  <script src="/script.js"></script>
+  <script src="/snipcart.js"></script>
+  <script src="https://kit.fontawesome.com/ed6abc5727.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="py-2 px-4 bg-black text-white sticky top-0 z-10 flex">
+        <div>
+            <h1 class="text-2xl"><span class="italic">Man</span>Bags</h1>
+            <p class="text-slate-400">Luxary bags for men.</p>
+        </div>
+        <div class="ml-auto my-auto">
+            <button class="snipcart-checkout flex items-center relative">
+                <span class="snipcart-total-price text-sm">$0.00</span>
+                <i class="fa-solid fa-cart-shopping text-3xl p-2"></i>
+                <span class="snipcart-items-count absolute top-0 right-0 bg-blue-500 block w-5 h-5 text-xs rounded-full leading-5">0</span>
+            </button>
+        </div>
+
+        <div class="pl-4 my-auto">
+            <button class="snipcart-customer-signin">
+                <i class="fa-solid fa-user text-3xl pl-4 border-l border-l-white"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <header class="flex bg-[url('/assets/bg.jpg')] bg-cover h-[calc(100vh-72px)] min-h-[400px]">
+            <div class="m-auto text-center">
+                <h1 class="text-3xl mb-8"><span class="italic">Man</span>Bags</h1>
+                <h1 class="mb-8 drop-shadow-lg text-7xl underline text-white decoration-black underline-offset-8">Clean &amp; Modern.</h1>
+                <p class="text-lg mb-8 drop-shadow-lg">Luxary bags for men.</p>
+                <button
+                    id="btn-browse-collection" 
+                    class="bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors">
+                    Browse the collection
+                </button>
+            </div>
+        </header>
+
+        <section id="product-1" 
+            class="product md:flex max-w-screen-xl mx-auto p-20 items-center gap-6">
+            <div class="md:min-w-[30%] md:max-w-[30%]">
+                <img src="/assets/1.jpeg" alt="Valmont Leather" />
+            </div>
+            <div class="flex-grow">
+                <h1 class="text-7xl">Valmont Leather</h1>
+                <p class="mt-8">
+                    Valmont Leather represents timeless sophistication and refined craftsmanship.
+                    Inspired by classic European luxury, the brand focuses on premium leather bags 
+                    designed for modern professionals who value durability, elegance, and 
+                    understated style. Each piece blends high-quality materials with meticulous 
+                    attention to detail, creating accessories that are both functional and 
+                    effortlessly luxurious.
+                </p>
+                <p class="text-2xl mt-8">
+                    $79.99
+                </p>
+                <label class="text-sm mt-8 inline-block">Quantity</label>
+                <div class="grid grid-cols-[100px_1fr] gap-8">
+                    <input class="quantity border border-black rounded-md text-center px-2" type="number" value="1" min="1" />
+                    <button
+                        data-item-id="valmont-leather"
+                        data-item-price="79.99"
+                        data-item-description="Valmont Leather represents timeless sophistication and refined craftsmanship"
+                        data-item-image="/assets/1.jpg"
+                        data-item-name="Valmont Leather"
+                        data-item-url="/"
+                        class="snipcart-add-item bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors">
+                        Add to cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="product-2" 
+            class="product md:flex flex-row-reverse max-w-screen-xl mx-auto p-20 items-center gap-6">
+            <div class="md:min-w-[30%] md:max-w-[30%]">
+                <img src="/assets/2.jpeg" alt="Aurelian Goods" />
+            </div>
+            <div class="flex-grow">
+                <h1 class="text-7xl">Aurelian Goods</h1>
+                <p class="mt-8">
+                    Aurelian Goods embodies modern luxury rooted in heritage craftsmanship. 
+                    The name “Aurelian,” derived from the Latin word aureus meaning “golden,” 
+                    reflects the brand’s commitment to excellence and premium quality. 
+                    The collection features finely crafted leather bags designed for men 
+                    who appreciate sophisticated design, lasting materials, and a refined 
+                    lifestyle.                </p>
+                <p class="text-2xl mt-8">
+                    $86.99
+                </p>
+                <label class="text-sm mt-8 inline-block">Quantity</label>
+                <div class="grid grid-cols-[100px_1fr] gap-8">
+                    <input class="quantity border border-black rounded-md text-center px-2" type="number" value="1" min="1" />
+                    <button 
+                        data-item-id="aurelian-goods"
+                        data-item-price="86.99"
+                        data-item-description="Aurelian Goods embodies modern luxury rooted in heritage craftsmanship"
+                        data-item-image="/assets/2.jpg"
+                        data-item-name="Aurelian Goods"
+                        data-item-url="/"
+                        class=" snipcart-add-item bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors">
+                        Add to cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="product-3" 
+            class="product md:flex max-w-screen-xl mx-auto p-20 items-center gap-6">
+            <div class="md:min-w-[30%] md:max-w-[30%]">
+                <img src="/assets/3.jpeg" alt="Ravello" />
+            </div>
+            <div class="flex-grow">
+                <h1 class="text-7xl">Ravello</h1>
+                <p class="mt-8">
+                    Ravello is a luxury leather brand inspired by the elegance of Mediterranean 
+                    living. Named after the iconic Italian coastal town known for its beauty and 
+                    culture, the brand creates sleek, minimalist leather bags that combine 
+                    Italian-inspired design with modern functionality. Ravello represents 
+                    effortless style, craftsmanship, and travel-ready sophistication.                </p>
+                <p class="text-2xl mt-8">
+                    $56.99
+                </p>
+                <label class="text-sm mt-8 inline-block">Quantity</label>
+                <div class="grid grid-cols-[100px_1fr] gap-8">
+                    <input class="quantity border border-black rounded-md text-center px-2" type="number" value="1" min="1" />
+                    <button 
+                        data-item-id="ravello"
+                        data-item-price="56.99"
+                        data-item-description="Aurelian Goods embodies modern luxury rooted in heritage craftsmanship"
+                        data-item-image="/assets/3.jpg"
+                        data-item-name="Ravello"
+                        data-item-url="/"
+                        class="snipcart-add-item bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors">
+                        Add to cart
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-3xl p-20 from-slate-800 to-zinc-800">
+        <div class="flex justify-center gap-8">
+            <a href="https://facebook.com">
+                <i class="fa-brands fa-facebook hover:text-blue-500 transition-colors"></i>
+            </a>
+            <a href="https://youtube.com">
+                <i class="fa-brands fa-youtube hover:text-red-500 transition-colors"></i>
+            </a>
+            <a href="https://instagram.com">
+                <i class="fa-brands fa-instagram hover:text-pink-500 transition-colors"></i>
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
